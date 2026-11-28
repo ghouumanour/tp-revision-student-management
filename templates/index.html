@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestion des notes</title>
+</head>
+<body>
+  <h1>Gestion des notes</h1>
+  <form method="POST" action="/">
+    <input type="text" id="notes" name="notes" placeholder="12,15,18">
+    <button type="submit" id="calculer">Calculer</button>
+  </form>
+
+  {% if error %}
+    <p id="erreur" style="color:red">{{ error }}</p>
+  {% endif %}
+
+  {% if result %}
+    <p>Moyenne : <span id="moyenne">{{ result.average }}</span></p>
+    <p>Mention : <span id="mention">{{ result.mention }}</span></p>
+    <p>Statut : <span id="admission">{{ result.admitted }}</span></p>
+  {% endif %}
+</body>
+</html>
