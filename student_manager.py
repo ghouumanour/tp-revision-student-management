@@ -14,9 +14,10 @@ def get_mention(average):
         return "Assez bien"
     elif average < 16:
         return "Bien"
-    else:
+    elif average < 18:
         return "Très bien"
-   
+    else:
+        return "Excellent"
 
 
 def is_admitted(average):
